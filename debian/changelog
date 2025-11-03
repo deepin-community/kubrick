@@ -1,3 +1,9 @@
+kubrick (4:21.08.0-1deepin1) unstable; urgency=medium
+
+  * fix: adapt to KF5Games 7.5 to make it build again
+
+ -- sisungo <sisungo@icloud.com>  Mon, 3 Nov 2025 19:44:12 +0800
+
 kubrick (4:21.08.0-1) unstable; urgency=medium
 
   [ Norbert Preining ]
